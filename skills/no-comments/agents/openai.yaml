@@ -1,0 +1,7 @@
+interface:
+  display_name: "No Comments"
+  short_description: "Delete comments that don't earn their place"
+  default_prompt: "Use $no-comments on my current diff."
+
+policy:
+  allow_implicit_invocation: false
