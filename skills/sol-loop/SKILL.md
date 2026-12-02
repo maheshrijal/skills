@@ -107,11 +107,12 @@ should open, no concern of your own. Stuck: an item stays disputed after
 two replies, or budget ends without agreement. Show both sides in 2-3
 lines each. The user decides. Budget end is not approval.
 
-Do not push during the loop. After agreement, push any fixes as new
-commits to the change's branch without asking, and update a stale PR
+Do not push during the loop. After agreement, push the reviewed change as
+new commits to its branch without asking, and update a stale PR
 description. Ask only if you have a real concern, a fix changes agreed
-scope or needs the user's decision, or the request is unclear. Never force-push. Merge, apply infrastructure, or push
-to the default branch only on the user's go-ahead.
+scope or needs the user's decision, or the request is unclear. Never
+force-push. Merge, apply infrastructure, or push to the default branch
+only on the user's go-ahead.
 
 Do not post PR comments or add review results to the PR description. Put
 review results in the final reply only.

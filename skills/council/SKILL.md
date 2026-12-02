@@ -53,8 +53,8 @@ If a delegate gives no score, write `no score`. Do not invent one.
 
 For a code review of the user's own change, fix findings you agree with,
 then request a fresh review. Repeat until all delegates are satisfied, then
-commit only the change's files and push any fixes as new commits to the
-change's branch. Update a stale PR description. Do not ask first unless you
+push only the reviewed change, as new commits, to its branch. Update a
+stale PR description. Do not ask first unless you
 have a real concern, a fix changes agreed scope or needs the user's
 decision, delegates disagree and the code does not settle it, or the
 request is unclear. Never force-push.
