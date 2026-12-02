@@ -107,9 +107,24 @@ no concern of your own. Stuck: an item stays disputed after two replies,
 or budget ends. Show both sides in 2-3 lines each. The user decides.
 Budget end is not approval.
 
-Do not push during the loop. Push after agreement only if the user asked
-to push, ship, or update the PR. Do not post PR comments or add review
-results to the PR description. Put review results in the final reply only.
+Do not push during the loop. After agreement, commit the fixes and push
+them to the change's branch without asking. Use a new commit; do not amend
+or force-push. If the PR description no longer matches the change, update
+it. Ask first only to push to the default branch.
+
+Stop and ask instead of pushing only when:
+
+- You have a real concern that the change or plan is wrong or unsafe.
+- A fix would change the scope or plan the user agreed to, or needs a
+  decision only the user can make.
+- You cannot tell what the user meant.
+- You and Sol are stuck (above).
+
+State the concern in 1-2 lines. Otherwise do not ask "should I push?".
+Never merge or apply infrastructure without the user's go-ahead.
+
+Do not post PR comments or add review results to the PR description. Put
+review results in the final reply only.
 
 Report: rounds, model, what Sol changed, diff size before/after, fixed and
 declined findings with reasons, usage if exposed (else say not), pushed or not.
