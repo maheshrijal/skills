@@ -102,14 +102,20 @@ Mark each old id `resolved` or `still open: <reason>`.
 
 ## 5. Stop and ship
 
-Agreed: APPROVE on the current behavior diff, no blocker or should open,
-no concern of your own. Stuck: an item stays disputed after two replies,
-or budget ends. Show both sides in 2-3 lines each. The user decides.
-Budget end is not approval.
+Agreed: APPROVE or only nits on the current behavior diff, no blocker or
+should open, no concern of your own. Stuck: an item stays disputed after
+two replies, or budget ends without agreement. Show both sides in 2-3
+lines each. The user decides. Budget end is not approval.
 
-Do not push during the loop. Push after agreement only if the user asked
-to push, ship, or update the PR. Do not post PR comments or add review
-results to the PR description. Put review results in the final reply only.
+Do not push during the loop. After agreement, push the reviewed change as
+new commits to its branch without asking, and update a stale PR
+description. Ask only if you have a real concern, a fix changes agreed
+scope or needs the user's decision, or the request is unclear. Never
+force-push. Merge, apply infrastructure, or push to the default branch
+only on the user's go-ahead.
+
+Do not post PR comments or add review results to the PR description. Put
+review results in the final reply only.
 
 Report: rounds, model, what Sol changed, diff size before/after, fixed and
 declined findings with reasons, usage if exposed (else say not), pushed or not.

@@ -51,9 +51,15 @@ Rounds: 2
 
 If a delegate gives no score, write `no score`. Do not invent one.
 
-If fixes are authorized and you agree with their recommendations, make the changes and request a fresh
-review after. Continue this process until all delegates are satisfied with the
-outcome.
+For a code review of the user's own change, fix findings you agree with,
+then request a fresh review. Repeat until all delegates are satisfied, then
+push only the reviewed change, as new commits, to its branch. Update a
+stale PR description. Do not ask first unless you
+have a real concern, a fix changes agreed scope or needs the user's
+decision, delegates disagree and the code does not settle it, or the
+request is unclear. Never force-push.
+Merge, apply infrastructure, or push to the default branch only on the
+user's go-ahead.
 
 Do not let repeated reviews result in scope creep. It is your job to fight to
 keep scope limited.
