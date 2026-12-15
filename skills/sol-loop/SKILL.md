@@ -80,21 +80,14 @@ each old ID as `resolved` or `still open: <reason>`.
 
 ## 5. Finish
 
-- **Approved:** The reviewer approves or has only nits on the current behavior
-  diff, no blockers or `should` items remain, and you have no concerns.
-- **Stuck or out of rounds:** If a finding stays disputed after two replies
-  or the budget ends without agreement, summarize both sides in 2-3 lines
-  each and let the user decide. Hitting the round limit is not approval.
+- **Approved:** No open blockers or `should` items on the current diff.
+- **Stuck or out of rounds:** Summarize both sides in 2-3 lines each and let
+  the user decide. Hitting the round limit is not approval.
 
-Do not push during the loop. After agreement, push the reviewed change as
-new commits to its branch without asking, and update a stale PR
-description. Ask first if you have a real concern, a fix changes agreed
-scope or needs the user's decision, or the request is unclear. Never
-force-push. Merge, apply infrastructure, or push to the default branch
-only on the user's go-ahead.
+Do not push during the loop. Push after approval only if asked. When pushing to
+a PR, add above the model blurb:
 
-Do not post PR comments or add review results to the PR description. Put
-review results in the final reply only.
+`Reviewed with sol-loop: <N> rounds with <model display name>. Verdict: approved.`
 
 Summarize: rounds, model used, diff size before/after, what changed, declined
 findings, and whether you pushed.
