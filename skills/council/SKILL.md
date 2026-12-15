@@ -28,10 +28,8 @@ permanent tests on narrow fixes or UI polish when proof is provided.
 
 ## Reporting
 
-Report all results in the thread. On public PRs, never add review results or
-model names to the description or comments. If a private PR is open, edit the PR
-description (do not post a comment) to place this table before the final
-attribution line:
+Report all results in the thread, using this table. Never add them to a PR
+description or comment.
 
 ```markdown
 ## Council review
