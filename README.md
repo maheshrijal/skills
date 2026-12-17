@@ -27,8 +27,9 @@ npx skills add maheshrijal/skills --skill repo-history-triage --global --yes
 
 ## Available Skills
 
-Currently this repo contains 6 skills:
+Currently this repo contains 7 skills:
 
+- `rename-thread` adds the repo, issue and PR numbers, and a short topic to the current chat title. Use `/rename-thread` in Claude Code or `$rename-thread` in Codex, including inside T3 Code.
 - `repo-history-triage`: Analyze Git repository history to surface churn hotspots, ownership concentration, bug-prone files, delivery momentum, and firefighting patterns.
 - `council`: Bring in Claude Opus, GPT Sol, and GPT Astra for review or feedback.
 - `sol-loop`: Use GPT Sol to review your code in a loop.
